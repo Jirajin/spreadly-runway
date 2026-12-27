@@ -1,5 +1,5 @@
 :HL["/spreadly-runway/_next/static/chunks/09747rtveo-u2.css","style"]
-:HL["/spreadly-runway/_next/static/chunks/3ptj12oj15oev.css","style"]
+:HL["/spreadly-runway/_next/static/chunks/0iesvsjko8yvv.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Anton&family=Nunito:wght@400;600;700;800;900&family=Space+Mono:wght@400;700&display=swap","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"XdtXhreY4mHGE5cBVZP3I","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"daxU4uTeviJTv3y9Ft02F","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
